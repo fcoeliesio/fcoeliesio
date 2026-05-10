@@ -1,7 +1,3 @@
-###
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=fcoeliesio&show_icons=true&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fcoeliesio&layout=compact)
-
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=linux,python,java,bash,figma" />
