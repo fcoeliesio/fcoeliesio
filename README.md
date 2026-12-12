@@ -5,8 +5,8 @@
 </p>
 
 ## 💼 Atuação Profissional
-- Professor de Química - Seduc/CE | 2017 - atual
-- Tutor EaD na Universidade Federal do Cariri - UFCA | 2025 - 2025
+- Professor de Química - Seduc/CE
+- Tutor EaD na Universidade Federal do Cariri - UFCA
 
 ## 🎓 Formação Acadêmica
 - Especialista em Internet das Coisas - IFRO, 2026.
